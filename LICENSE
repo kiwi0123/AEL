@@ -1,4 +1,6 @@
-Anti-Evil License (AEL) v1.1
+Anti-Evil License (AEL) v1.2
+Copyright (c) [YEAR] [COPYRIGHT HOLDER]
+
 "Evil" in this license means only what is listed below: Harmful use,
 and the people excluded in clause 6. Nothing else is meant by it.
 This is NOT an open-source license. It does not follow the Open Source
@@ -16,7 +18,7 @@ PERMISSIONS
 2. You may Fork the Software if: (a) your Fork contains real changes of
    your own, (b) you keep this license and the copyright line above, (c) you
    list all your changes in a file called CHANGES, and (d) you show the
-   credit "Based on Navi Browser by kiwi0123" where users can see it.
+   credit "Based on [PROJECT NAME] ([PROJECT URL])" where users can see it.
 
 RESTRICTIONS
 3. You may not copy any part of the Software into a different project.
@@ -26,8 +28,12 @@ RESTRICTIONS
    against children, or of war crimes or crimes against humanity.
 
 THIRD-PARTY SOFTWARE
-The Software uses third-party components (for example PyQt6) that keep
-their own licenses. This license does not change those licenses.
+The Software may include or depend on third-party components. Those
+components keep their own licenses, and this license does not change
+them. If this license conflicts with the license of a third-party
+component, that component's license applies to that component. You are
+responsible for following the licenses of any third-party components you
+use or distribute with the Software.
 
 TERMINATION
 If you break these terms, your permission to use the Software ends.
