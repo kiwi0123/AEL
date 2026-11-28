@@ -1,7 +1,11 @@
-# KSAL
-honestly, ive decided i dont like using ither license templates. so i made my own. here it is:
+# AEL
+honestly, ive decided i dont like using ither license templates. so i made my own. here it is
+v1.1
 
 ```
+Anti-Evil License (AEL) v1.0
+"Evil" in this license means only what is listed below: Harmful use,
+and the people excluded in clause 6. Nothing else is meant by it.
 This is NOT an open-source license. It does not follow the Open Source
 Definition. The source code is available for you to read.
 
