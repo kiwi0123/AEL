@@ -3,7 +3,7 @@ honestly, ive decided i dont like using ither license templates. so i made my ow
 v1.1
 
 ```
-Anti-Evil License (AEL) v1.0
+Anti-Evil License (AEL) v1.1
 "Evil" in this license means only what is listed below: Harmful use,
 and the people excluded in clause 6. Nothing else is meant by it.
 This is NOT an open-source license. It does not follow the Open Source
