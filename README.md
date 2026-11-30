@@ -1,6 +1,6 @@
 # AEL
 honestly, ive decided i dont like using ither license templates. so i made my own. here it is
-v1.1
+v1.2
 
 ```
 Anti-Evil License (AEL) v1.2
